@@ -3,7 +3,7 @@
 import cv2
 import numpy as np
 
-from src.analysis.face_analyzer import FaceAnalyzer
+from src.service.drowsiness.face_analyzer import FaceAnalyzer
 from src.core.config import (
     DISTRACTION_TIMEOUT,
     DROWSY_CLOSED_SECONDS,
@@ -19,12 +19,12 @@ from src.core.config import (
     PERCLOS_WINDOW_SECONDS,
     RIGHT_EYE,
 )
-from src.detection.face_detector import FaceDetector
+from src.service.absence.face_detector import FaceDetector
 from src.domain.enums import FocusState
 from src.engine.interface import IAnalysisEngine
 from src.repository.focus_event_client import FocusEventClient
 from src.service.state_manager import StateManager
-from src.services.drowsiness_manager import DrowsinessManager
+from src.service.drowsiness.drowsiness_manager import DrowsinessManager
 
 
 class RealMediaPipeEngine(IAnalysisEngine):
